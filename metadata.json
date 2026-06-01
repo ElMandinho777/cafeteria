@@ -1,0 +1,6 @@
+{
+  "name": "The Quiet Ritual",
+  "description": "Café de Especialidad y experiencias sensoriales sublimes con personalizador interactivo y carrito de compras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
